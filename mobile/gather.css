@@ -1,0 +1,47 @@
+*{box-sizing:border-box}html,body{margin:0;height:100%}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#f7f5f1;color:#22252a;font-size:18px}
+button,input,select,textarea{font:inherit}
+button{min-height:56px;min-width:56px;padding:10px 18px;border-radius:14px;border:2px solid #d8d2c6;background:#fff;cursor:pointer;touch-action:manipulation}
+button:active{transform:scale(.98)}button.primary{background:#2f6f4e;color:#fff;border-color:#2f6f4e}
+button.danger{color:#b3261e}button.on{background:#22252a;color:#fff}
+input,select,textarea{min-height:56px;padding:10px 14px;border-radius:12px;border:2px solid #d8d2c6;background:#fff;width:100%}
+header{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:12px 16px;background:#fff;border-bottom:2px solid #e6e0d2;position:sticky;top:0;z-index:5}
+header .brand{font-size:28px;font-weight:800;margin-right:auto}
+header .clock{font-size:26px;font-weight:700}
+header .weather{font-size:18px;color:#555}
+nav.tabs{display:flex;gap:8px;flex-wrap:wrap;padding:12px 16px 0}
+nav.tabs button{font-size:20px;font-weight:700;flex:1 1 120px}
+main{padding:16px;max-width:1600px;margin:0 auto;padding-bottom:70px}
+.grid{display:grid;gap:14px}
+.week{grid-template-columns:repeat(7,1fr)}
+.month{grid-template-columns:repeat(7,1fr)}
+.daycell{background:#fff;border:2px solid #e6e0d2;border-radius:16px;padding:10px;min-height:130px;cursor:pointer}
+.daycell.today{border-color:#2f6f4e;box-shadow:0 0 0 2px #2f6f4e33}
+.daycell.other{opacity:.45}.daycell h3{margin:0 0 8px;font-size:17px}
+.card{background:#fff;border:2px solid #e6e0d2;border-radius:16px;padding:14px;margin-bottom:12px}
+.ev{border-left:10px solid #888;border-radius:10px;background:#faf8f3;padding:10px 12px;margin:6px 0;font-size:16px}
+.ev b{display:block;font-size:18px}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.row>*{flex:0 1 auto}.grow{flex:1 1 200px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;border:2px solid #d8d2c6;background:#fff;min-height:48px;cursor:pointer;font-weight:700}
+.dot{width:20px;height:20px;border-radius:50%;display:inline-block;border:2px solid #0002}
+.bigcheck{width:64px;height:64px;font-size:30px;border-radius:16px;flex:0 0 auto}
+.done{text-decoration:line-through;opacity:.55}
+.stars{color:#e8a100;font-weight:800}
+form.panel{background:#fff;border:2px solid #d8d2c6;border-radius:16px;padding:16px;display:grid;gap:10px;margin-bottom:16px}
+form.panel .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+label{font-weight:700;font-size:15px;display:grid;gap:6px}
+h2{margin:6px 0 14px;font-size:30px}
+.overlay{position:fixed;inset:0;background:#000;z-index:50;display:flex;align-items:center;justify-content:center;color:#fff;text-align:center}
+.overlay img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.92}
+.overlay .big{position:relative;font-size:clamp(48px,10vw,120px);font-weight:800;text-shadow:0 2px 18px #000}
+.overlay .sub{position:relative;font-size:clamp(20px,3vw,34px);text-shadow:0 2px 12px #000}
+.pinpad{display:grid;grid-template-columns:repeat(3,96px);gap:12px;justify-content:center;margin-top:20px}
+.pinpad button{height:80px;font-size:32px;font-weight:800}
+.photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
+.photos figure{margin:0}.photos img{width:100%;height:150px;object-fit:cover;border-radius:14px}
+footer{position:fixed;bottom:0;right:0;z-index:9;font-size:12px;color:#777;background:rgba(247,245,241,.9);padding:3px 8px;border-radius:8px 0 0 0}
+footer button{min-height:0;min-width:0;padding:2px 4px;border:none;background:none;text-decoration:underline;color:inherit}
+@media (orientation:portrait){.week{grid-template-columns:1fr}.month .daycell{min-height:92px;padding:6px}.ev{font-size:13px;padding:6px}body{font-size:17px}}
+@media (max-width:700px){.month{grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}header .brand{font-size:22px}}
+@media (min-width:1400px){body{font-size:21px}.daycell{min-height:170px}}

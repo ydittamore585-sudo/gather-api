@@ -1,0 +1,9 @@
+{
+  "name": "gather-api",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Gather — Family Calendar REST API (zero dependencies)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "test": "node test.mjs" },
+  "engines": { "node": ">=18" }
+}
